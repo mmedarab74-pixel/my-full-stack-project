@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of an aspiring full-stack developer">
+  <title>Mmedara | Aspiring Full-Stack Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Mmedara</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#skills" class="nav__link">Skills</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" aria-label="Toggle dark mode">
+        <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">☀</span>
+        <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__content">
+        <p class="hero__greeting">Hello, I'm</p>
+        <h1 class="hero__name">Mmedara</h1>
+        <p class="hero__title">Aspiring Full-Stack Developer</p>
+        <p class="hero__tagline">
+          NYSC graduate building real projects — from responsive web pages to full-stack trading tools.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#contact" class="btn btn--secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section__title">About Me</h2>
+        <div class="about">
+          <div class="about__text">
+            <p>
+              I'm a recent NYSC graduate on a mission to become a full-stack developer. I learn by building —
+              not watching endless tutorials. Every project in my portfolio is something I shipped, tested, and
+              pushed to GitHub.
+            </p>
+            <p>
+              Outside of code, I'm deep into forex trading with an SMC/ICT focus on XAUUSD. That interest drives
+              the tools I build: position calculators, trade journals, and dashboards that solve real problems I
+              face every day.
+            </p>
+            <p>
+              Currently mastering JavaScript, React, and Node.js — with the goal of landing a remote developer
+              role and building products that matter.
+            </p>
+          </div>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__number">NYSC</span>
+              <span class="stat__label">Graduate</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">XAUUSD</span>
+              <span class="stat__label">Trading Focus</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">100%</span>
+              <span class="stat__label">Build-First Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Skills</h2>
+        <div class="skills">
+          <div class="skills__group">
+            <h3 class="skills__heading">Frontend</h3>
+            <ul class="skills__list">
+              <li class="skill-tag">HTML5</li>
+              <li class="skill-tag">CSS3</li>
+              <li class="skill-tag">Flexbox</li>
+              <li class="skill-tag">Responsive Design</li>
+              <li class="skill-tag">JavaScript</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3 class="skills__heading">Tools</h3>
+            <ul class="skills__list">
+              <li class="skill-tag">Git</li>
+              <li class="skill-tag">GitHub</li>
+              <li class="skill-tag">Terminal</li>
+              <li class="skill-tag">VS Code</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3 class="skills__heading">Learning Next</h3>
+            <ul class="skills__list">
+              <li class="skill-tag skill-tag--upcoming">React</li>
+              <li class="skill-tag skill-tag--upcoming">TypeScript</li>
+              <li class="skill-tag skill-tag--upcoming">Node.js</li>
+              <li class="skill-tag skill-tag--upcoming">PostgreSQL</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section__title">Projects</h2>
+        <div class="projects">
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Gold Stack Calculator</h3>
+              <span class="project-card__badge">Vanilla JS</span>
+            </div>
+            <p class="project-card__desc">
+              XAUUSD position size calculator based on account balance, risk percentage, and stop loss distance.
+            </p>
+            <div class="project-card__links">
+              <a href="../gold-stack-calculator/index.html" class="project-card__link">Live Demo →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Todo List App</h3>
+              <span class="project-card__badge">Vanilla JS</span>
+            </div>
+            <p class="project-card__desc">
+              Interactive task manager with add, complete, delete, filter, and localStorage persistence.
+            </p>
+            <div class="project-card__links">
+              <a href="../todo-list/index.html" class="project-card__link">Live Demo →</a>
+            </div>
+          </article>
+
+          <article class="project-card project-card--upcoming">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Trading Toolkit</h3>
+              <span class="project-card__badge project-card__badge--upcoming">Coming Soon</span>
+            </div>
+            <p class="project-card__desc">
+              Full-stack trading journal with auth, database, and live XAUUSD price feed. The capstone project.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Contact</h2>
+        <p class="contact__intro">Open to collaborations, feedback on my projects, or junior dev opportunities.</p>
+        <ul class="contact__links">
+          <li>
+            <a href="mailto:mmedara@example.com" class="contact__link">
+              <span class="contact__icon" aria-hidden="true">✉</span>
+              mmedara@example.com
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/mmedarab74-pixel" target="_blank" rel="noopener noreferrer" class="contact__link">
+              <span class="contact__icon" aria-hidden="true">⌘</span>
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact__link">
+              <span class="contact__icon" aria-hidden="true">in</span>
+              LinkedIn
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Mmedara. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
