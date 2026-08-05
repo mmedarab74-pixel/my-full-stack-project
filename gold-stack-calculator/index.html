@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gold Stack Calculator</title>
+</head>
+<body>
+
+    <h1> Gold Stack Calculator</h1>
+
+    <form id="calculator-form">
+        <label>Account Balance ($):
+            <input type="number" id="balance" required>
+        </label>
+        <br><br>
+
+        <label>Risk (%):
+            <input type="number" id="riskPercent" step="0.01" required>
+        </label>
+        <br><br>
+
+        <label> Entry Price:
+            <input type="number" id="entryPrice" step="0.01" required>
+        </label>
+        <br><br>
+
+        <label> Stop Loss Price:
+            <input type="number" id="stopLossPrice" step="0.01">
+        </label>
+        <br><br>
+
+        <label> Stop Loss (pips):
+            <input type="number" id="stopLossPips" step="0.01">
+        </label>
+        <br><br>
+
+        <label> Take Profit Price:
+            <input type="number" id="takeProfitPrice" step="0.01">
+        </label>
+        <br><br>
+
+        <label> Take Profit (pips):
+            <input type="number" id="takeProfitPips" step="0.1">
+        </label>
+        <br><br>
+
+
+        <button type="submit">Calculate</button>
+
+    </form>
+
+    <h2>Results</h2>
+    <p id="output"></p>
+
+    <script>
+        document.getElementById('calculator-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const balance = parseFloat(document.getElementById('balance').value);
+            const riskPercent = parseFloat(document.getElementById('riskPercent').value);
+            const entryPrice = parseFloat(document.getElementById('entryPrice').value);
+            const stopLossPrice = parseFloat(document.getElementById('stopLossPrice').value);
+            const stopLossPips = parseFloat(document.getElementById('stopLossPips').value);
+
+            const dollarRisk = balance * (riskPercent / 100);
+            const stopLossDistance = Math.abs(entryPrice - stopLossPrice);
+            const positionSize = dollarRisk / stopLossDistance;
+
+            document.getElementById('output').textContent = 
+                "Position Size: " + positionSize.toFixed(4) + " oz, Total Risk: $" + dollarRisk.toFixed(2);
+        });
+    </script>
+
+
+
+
+</body>
+</html>
